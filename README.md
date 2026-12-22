@@ -1,6 +1,6 @@
 # Olá, eu sou o Guilherme 👋
 
-Crio sites, sistemas de gestão e automações para pequenos negócios.
+Crio sites, sistemas de gestão e automações para diferentes negócios.
 
 ## Projetos em destaque
 
